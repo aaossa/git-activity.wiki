@@ -2,8 +2,6 @@ A custom git command to display an activity graph (like the contribution graph o
 
 ### Usage
 
-You can use the same commit limmits as in `git log`: `--author`, `--number`, `--until`, `--before`, and more. ([`git-log` docs](https://git-scm.com/docs/git-log#_commit_limiting)). Some basic examples:
-
 ```bash
 # Display activity for this branch
 $ git activity -h
@@ -57,6 +55,9 @@ Fri █████████████████████████�
 
 ![image](https://user-images.githubusercontent.com/10425834/170083883-6145a11f-b6d8-490e-a751-45c2d6552698.png)
 
+### Run On Mac
+
+You need to install `coreutils`. If you have brew available, you can execute the command `brew install coreutils`.
 
 ### License
 
